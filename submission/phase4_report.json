@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-m63lphuysq-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/eurecom-lab-512621-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-f0db54",
+    "chat_replies": 3,
+    "instance": "1763af66",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " geat, thou take me a poorty.\n\nHENRY BOLINGBRO:\n\nThe Manswer:\nAnd condry without",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "a8330250",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
